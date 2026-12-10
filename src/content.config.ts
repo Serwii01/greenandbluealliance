@@ -17,4 +17,23 @@ const equipo = defineCollection({
     }),
 });
 
-export const collections = { equipo };
+// Embajadores del Pacto Europeo por el Clima que colaboran con la alianza.
+// Misma ficha que el equipo, mas enlaces a sus proyectos propios.
+const embajadores = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/embajadores' }),
+  schema: ({ image }) =>
+    z.object({
+      nombre: z.string(),
+      cargo: z.string(),
+      orden: z.number(),
+      titular: z.string(),
+      foto: image(),
+      fotoFicha: image(),
+      alt: z.string(),
+      pilaresTitulo: z.string(),
+      pilares: z.array(z.object({ titulo: z.string(), texto: z.string() })).length(3),
+      enlaces: z.array(z.object({ titulo: z.string(), url: z.string().url() })).default([]),
+    }),
+});
+
+export const collections = { equipo, embajadores };

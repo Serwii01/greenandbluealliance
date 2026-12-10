@@ -56,5 +56,6 @@ export const nav = [
   { titulo: 'Qué hacemos', href: '/que-hacemos/' },
   { titulo: 'Metodología', href: '/metodologia/' },
   { titulo: 'Equipo', href: '/equipo/' },
+  { titulo: 'Embajadores', href: '/embajadores/' },
   { titulo: 'Colabora', href: '/colabora/' },
 ] as const;
