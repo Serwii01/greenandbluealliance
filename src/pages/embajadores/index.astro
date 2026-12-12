@@ -4,6 +4,7 @@ import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import PageHero from '../../components/PageHero.astro';
 import Section from '../../components/Section.astro';
+import Boton from '../../components/Boton.astro';
 import Icono from '../../components/Icono.astro';
 import { url } from '../../lib/url';
 
@@ -12,16 +13,52 @@ const embajadores = (await getCollection('embajadores')).sort((a, b) => a.data.o
 
 <Base
   titulo="Embajadores"
-  descripcion="Embajadores y embajadoras del Pacto Europeo por el Clima que colaboran con Green & Blue Alliance para llevar la acción climática y la defensa del océano a su entorno."
+  descripcion="La comunidad de embajadores de Green and Blue Alliance: personas y organizaciones que inspiran, conciencian y movilizan a la sociedad por un futuro más sostenible."
 >
   <PageHero
-    eyebrow="Pacto Europeo por el Clima"
-    titulo="Embajadores europeos del Pacto por el Clima"
-    intro="El Pacto Europeo por el Clima es la iniciativa de la Comisión Europea que une a personas y organizaciones comprometidas con la acción climática. Sus embajadores informan, inspiran y movilizan a su comunidad. Estos son los que caminan junto a la alianza."
-    siguiente="#f8fafc"
+    eyebrow="Embajadores Green and Blue Alliance"
+    titulo="Personas que inspiran, conectan y transforman"
+    intro="¿Y si el cambio que necesita nuestro planeta comenzara con personas como tú?"
   />
 
-  <Section fondo="mist" titulo="Nuestros embajadores">
+  <Section>
+    <div class="grid gap-12 lg:grid-cols-[1.35fr_0.65fr] lg:gap-16">
+      <div class="gb-prose max-w-2xl">
+        <p>
+          Detrás de cada iniciativa que transforma nuestro entorno hay alguien que decidió no quedarse
+          mirando. Personas que creen que un futuro más sostenible es posible y que, para conseguirlo,
+          hay que pasar de las palabras a los hechos.
+        </p>
+        <p>
+          En Green and Blue Alliance creemos en el poder de las personas, en las alianzas y en la fuerza
+          de sumar voluntades. Por eso nace nuestra comunidad de embajadores. Personas y organizaciones
+          que, desde diferentes ámbitos, comparten un mismo propósito: inspirar, concienciar y movilizar
+          a la sociedad.
+        </p>
+        <p>
+          Cada embajador tiene una historia, una experiencia y una causa que merece ser conocida. Desde
+          la protección de nuestros océanos y la biodiversidad hasta la educación ambiental, la
+          sostenibilidad deportiva o la acción climática. No buscamos grandes discursos, sino compromisos
+          reales. Personas que aportan, que conectan y que demuestran que cada acción cuenta cuando
+          caminamos juntos.
+        </p>
+        <p>
+          Queremos que descubras quiénes son, qué hacen y qué les mueve. Quizá alguna de sus historias te
+          inspire, encuentres una causa con la que identificarte o descubras nuevas formas de participar.
+        </p>
+      </div>
+
+      <aside class="lg:self-center">
+        <blockquote class="border-l-4 border-leaf-600 pl-6">
+          <p class="font-display text-2xl font-semibold leading-snug text-navy-800 sm:text-3xl">
+            El cambio no tiene espectadores, necesita protagonistas.
+          </p>
+        </blockquote>
+      </aside>
+    </div>
+  </Section>
+
+  <Section fondo="mist" titulo="¿Quieres conocer a quienes ya han decidido formar parte del cambio?">
     <div class="grid gap-7 sm:grid-cols-2 lg:grid-cols-4">
       {embajadores.map((p) => (
         <a
@@ -33,6 +70,7 @@ const embajadores = (await getCollection('embajadores')).sort((a, b) => a.data.o
             alt={p.data.alt}
             widths={[400, 800]}
             sizes="(min-width: 1024px) 280px, (min-width: 640px) 45vw, 90vw"
+            loading="lazy"
             class="aspect-4/5 w-full object-cover"
           />
           <div class="flex flex-1 flex-col p-5">
@@ -47,6 +85,16 @@ const embajadores = (await getCollection('embajadores')).sort((a, b) => a.data.o
           </div>
         </a>
       ))}
+    </div>
+
+    <div class="mt-14 flex flex-col items-start gap-5 sm:flex-row sm:items-center sm:justify-between">
+      <p class="font-display text-xl font-semibold text-navy-800 sm:text-2xl">
+        Ellos caminan junto a Green and Blue Alliance. ¿Y tú?
+      </p>
+      <Boton href="/contacto/" class="shrink-0">
+        Escríbenos
+        <Icono nombre="flecha" class="size-4" />
+      </Boton>
     </div>
   </Section>
 </Base>

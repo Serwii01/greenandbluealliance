@@ -18,7 +18,7 @@ Producción: https://greenandbluealliance.org (GitHub Pages con dominio propio; 
   aviso legal, privacidad, 404). `robots.txt` se genera en `robots.txt.ts`.
 - `src/content/equipo/*.md`: una ficha por persona (esquema en `src/content.config.ts`: tres `pilares`
   exactos, `orden` 1-4 = junta directiva). El nombre del archivo es la URL.
-- `src/content/embajadores/*.md`: embajadores del Pacto Europeo por el Clima (mismo esquema que el equipo,
+- `src/content/embajadores/*.md`: comunidad de embajadores de la alianza (mismo esquema que el equipo,
   más `pilaresTitulo` obligatorio y `enlaces` opcionales). Páginas en `src/pages/embajadores/`.
 - `src/components/`, `src/layouts/Base.astro`, `src/lib/` (`url.ts` para rutas internas, `iconos.ts`).
 - `scripts/brand-assets.mjs`: regenera el logo, los favicons y `public/og.jpg` a partir de `src/assets/logo/_origen.jpg`.

@@ -17,7 +17,7 @@ const equipo = defineCollection({
     }),
 });
 
-// Embajadores del Pacto Europeo por el Clima que colaboran con la alianza.
+// Comunidad de embajadores de la alianza: personas y organizaciones que la acompañan.
 // Misma ficha que el equipo, mas enlaces a sus proyectos propios.
 const embajadores = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/embajadores' }),

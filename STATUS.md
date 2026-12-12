@@ -8,6 +8,7 @@
 - 2026-10-28: bloque y enlace de Teaming en Colabora, contador de visitas en el pie (Abacus, parte de 15.000) explicado en Privacidad, espacios corregidos en la portada y correo info@ confirmado.
 - 2026-12-10: CLAUDE.md y este STATUS.md.
 - 2026-12-10: nueva sección **Embajadores** (menú, junto a Equipo): «Embajadores europeos del Pacto por el Clima», con la ficha de Natalia Rodríguez Ruiz a partir de su CV (sin su teléfono ni su correo). Colección `src/content/embajadores/`; páginas `/embajadores/` y `/embajadores/<nombre>/`.
+- 2026-12-12: la página de Embajadores ya no es «del Pacto Europeo por el Clima»: presenta la comunidad de embajadores de Green and Blue Alliance con el texto de la asociación y cierra con «¿Y tú?» y un botón a Contacto. La ficha de Natalia no cambia (ella sí es embajadora del Pacto).
 
 ## Pendiente
 - Que Natalia (o su familia, si es menor) revise y dé el visto bueno a su ficha y a la foto antes de publicarla.
